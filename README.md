@@ -1,15 +1,22 @@
-# apps
+# Privacy policies
 
-Public pages shared by all our Android apps (privacy policies, support pages), served with GitHub Pages:
-
-https://shaktiswaroopbusiness.github.io/apps/
+This public repo has the privacy pages for our Android apps. The main website is https://shaktiswaroopbusiness.github.io, and its files are in the `shaktiswaroopbusiness.github.io` repo.
 
 | App | Privacy policy |
 |---|---|
-| Ghar Hisab | https://shaktiswaroopbusiness.github.io/apps/ghar-hisab/privacy.html |
+| SettleDay | https://shaktiswaroopbusiness.github.io/apps/settleday/privacy.html |
 | GigaLeft | https://shaktiswaroopbusiness.github.io/apps/gigaleft/privacy.html |
-| Photo & Sign Resizer | https://shaktiswaroopbusiness.github.io/apps/photo-sign-resizer/privacy.html |
+| Docloft | https://shaktiswaroopbusiness.github.io/apps/docloft/privacy.html |
 
-To add an app: create a folder named after the app with a `privacy.html` inside, and add it to `index.html` and this table.
+**Don't delete or rename these pages.** Google Play and the apps link to them. Keep these old pages too:
 
-No app source code lives here; this repo is public.
+- `ghar-hisab/privacy.html`: SettleDay's old address. Its policy text must match `settleday/privacy.html`.
+- `photo-sign-resizer/privacy.html`: the older app that Docloft replaced.
+
+`/apps/` sends visitors to the main website.
+
+When an app's data use or permissions change, update its policy and the "Last updated" date. Check that its Google Play answers match, and update the copy in the app's `docs` folder.
+
+To add an app, make a folder with a `privacy.html` file. Then add it to this list, `index.html`, and the main website's `index.html` and `sitemap.xml`.
+
+This repo is public. Don't add app source code, passwords or private details.
