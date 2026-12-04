@@ -7,6 +7,7 @@ This public repo has the privacy pages for our Android apps. The main website is
 | SettleDay | https://shaktiswaroopbusiness.github.io/apps/settleday/privacy.html |
 | GigaLeft | https://shaktiswaroopbusiness.github.io/apps/gigaleft/privacy.html |
 | Docloft | https://shaktiswaroopbusiness.github.io/apps/docloft/privacy.html |
+| Loudmouth | https://shaktiswaroopbusiness.github.io/apps/loudmouth/privacy.html |
 
 **Don't delete or rename these pages.** Google Play and the apps link to them. Keep these old pages too:
 
