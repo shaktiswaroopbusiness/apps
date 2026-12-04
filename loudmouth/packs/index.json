@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "id": "movie-night",
+   "name": "Movie Night",
+   "emoji": "🎬",
+   "blurb": "Films, actors, dialogues and cinema confessions",
+   "adult": false,
+   "version": 1,
+   "count": 120,
+   "file": "movie-night.json"
+  }
+ ]
+}
