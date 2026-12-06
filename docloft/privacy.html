@@ -30,11 +30,11 @@
 <header class="site"><div><a href="/#docloft">Docloft</a><a href="/#privacy">All privacy policies</a></div></header>
 <main>
 <h1>Privacy Policy – Docloft</h1>
-<p class="muted">Last updated: 3 December 2026 (v1.1)</p>
+<p class="muted">Last updated: 6 December 2026 (v1.2)</p>
 
-<p>Docloft ("the app") scans and stores your documents (land papers, insurance, certificates, ID proofs and more) in folders on your phone, and resizes photos, signatures and PDFs to the size a form asks for. This policy explains what data the app handles.</p>
+<p>Docloft ("the app") scans and stores your documents (land papers, insurance, certificates, ID proofs and more) in folders on your phone, and resizes photos, signatures and PDFs to the size a form asks for. This policy explains what data the app handles, where it goes and how you can delete it.</p>
 
-<p class="box"><b>In short:</b> your documents stay on your phone. They only leave when you share them or back them up yourself. No account, no cloud, no upload. We cannot see your documents.</p>
+<p class="box"><b>In short:</b> your documents stay on your phone. They only leave it when you share them, save a backup, or turn on <b>Google Drive backup</b>, which copies them to a hidden folder in <b>your own</b> Google Drive. There is no Docloft account and no Docloft server. We (the developer) never receive your documents and cannot see them.</p>
 
 <h2>Documents and photos</h2>
 <ul>
@@ -45,11 +45,28 @@
   <li><b>Text search:</b> the app reads the text in your scans on your device (ML Kit text recognition) so you can search for words like a policy number. This text stays on your phone.</li>
   <li><b>Passport photos:</b> the background is removed on your device (ML Kit selfie segmentation). The photo is not uploaded.</li>
 </ul>
-<p>Everything is stored in the app's private storage. Android backup is turned off for this app, so documents are not copied to any cloud. Uninstalling the app deletes them. You can make your own backup file (see below).</p>
+<p>Everything is stored in the app's private storage. Android backup is turned off for this app, so Android does not copy your documents to any cloud by itself. Uninstalling the app deletes them from the phone (copies you saved to your phone or to Google Drive stay; see below).</p>
 
-<h2>Sharing, saving and backups</h2>
-<p>When you tap Share, Print or Share a backup, the file is passed to the app you choose. The app does not send it anywhere by itself. <b>Save to phone</b> and <b>Save backup to phone</b> put a copy in the Documents/Docloft folder on your phone, where your file manager and other apps with file access can see it. These copies stay if you uninstall the app.</p>
-<p>A backup is a single .zip file with your documents, folders and expiry dates. <b>It is not password-protected and includes locked folders</b>, so keep it somewhere safe. Restoring reads that file from your phone, brings back your folders, keeps locked folders locked and sets your reminders again. It never deletes or changes documents already in the app, except putting a document back into a folder that the backup brings back.</p>
+<h2>Trash</h2>
+<p>A document you delete goes to Trash on your phone for 15 days, so you can bring it back. After 15 days, or when you choose "Delete forever" or "Empty", it is deleted from the phone. Documents in Trash are not included in backups.</p>
+
+<h2>Sharing, saving and backup files</h2>
+<p>When you tap Share, Print, Send by email or Share a backup, the file is passed to the app you choose. The app does not send it anywhere by itself. <b>Save to phone</b> and <b>Save backup to phone</b> put a copy in the Documents/Docloft folder on your phone, where your file manager and other apps with file access can see it. These copies stay if you uninstall the app.</p>
+<p>A backup file is a single .zip file with your documents, folders and expiry dates. <b>It is not password-protected and includes locked folders</b>, so keep it somewhere safe. Restoring reads that file from your phone, brings back your folders, keeps locked folders locked and sets your reminders again. It never deletes or changes documents already in the app, except putting a document back into a folder that the backup brings back.</p>
+<p><b>Send documents to:</b> if you save an email address in Settings, it is stored on your phone only and used to fill in the "To" line when you send a document by email. You can change or remove it at any time.</p>
+
+<h2>Google Drive backup (optional, off until you turn it on)</h2>
+<ul>
+  <li><b>What you allow:</b> when you turn it on, you pick one of the Google accounts on your phone from Google's own account list, and Google asks you to let Docloft use <b>its own hidden app folder</b> in that account's Google Drive (the permission Google calls <code>drive.appdata</code>). Docloft cannot see, open or change any other file in your Drive, and Docloft never sees your Google password.</li>
+  <li><b>What is copied:</b> the page photos of your documents, PDFs you imported, and a small index with your folders and document details (names, dates, expiry reminders, which folders are locked). PDFs that Docloft makes from your photos are not uploaded; they are made again on your phone when you restore. The backup also stores the app version and a random ID created by the app, so it can recognise its own backup. This ID is not linked to you or your phone.</li>
+  <li><b>When:</b> after you turn it on, and then automatically every few minutes while the app is open, only when something changed. Only new or changed pages are uploaded. By default this happens only on Wi-Fi; mobile data is used only if you allow it.</li>
+  <li><b>How:</b> files go directly from your phone to Google over an encrypted connection (HTTPS). They never pass through a server of ours, and we never receive them.</li>
+  <li><b>Where it is kept:</b> in your Google account, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, using your Drive storage. The backup has no separate password: anyone who can sign in to your Google account could restore it in Docloft. Locked folders are included and stay locked in the app after a restore.</li>
+  <li><b>Restore:</b> "Restore from Google Drive" downloads only the documents that are not already on your phone and adds them. It never deletes or changes documents already in the app.</li>
+  <li><b>On your phone:</b> the app keeps the email address of the Google account you chose, only on your phone, to show which account is used.</li>
+  <li><b>Turning it off and deleting it:</b> in Settings → Google Drive backup → Turn off, choose "Delete it from Drive" to remove the backup, or keep it. You can also delete it in Google Drive on the web (Settings → Manage apps → Docloft → Options → Delete hidden app data) and remove Docloft's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Uninstalling Docloft does not delete the backup, so you can restore it after reinstalling.</li>
+</ul>
+<p><b>Google API Services:</b> Docloft's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from your Google Drive is used only to back up and restore your Docloft documents for you. It is never sent to us or to anyone else, never used for advertising, and never read by people.</p>
 
 <h2>Locked folders</h2>
 <p>A locked folder opens only after your phone's fingerprint, face or PIN check (Android's own screen lock). The app never sees your fingerprint or PIN. Locked folders are hidden from the Home screen, search and the widget inside the app, and reminders for their documents don't show the document's name. The files are stored in the app's private storage like other documents.</p>
@@ -57,20 +74,32 @@
 <h2>Reminders and widget</h2>
 <p>Expiry reminders are scheduled on your phone as local notifications; no server is involved. The home-screen widget shows your document count and the name and date of the next document to expire (never one in a locked folder), read from your phone.</p>
 
+<h2>Feedback and sharing the app</h2>
+<p><b>Send feedback</b> opens your own email app with a message to us that you can read and change before sending. It adds the app version, Android version, phone model and app language to help us fix problems; you can delete these lines. We only receive what you choose to send, use it only to reply and improve the app, and never share it. <b>Share Docloft</b> opens your phone's share menu with a link to the app; nothing is sent until you pick an app.</p>
+
 <h2>Data we collect</h2>
-<p>We (the developer) do not collect, store or sell any personal information. The app has no account system and no server of its own.</p>
+<p>We (the developer) do not collect, store or sell any personal information. The app has no account system and no server of its own. If you use Google Drive backup, your backup is stored in your own Google Drive, not with us. The only data we ever receive is an email you choose to send us.</p>
 
 <h2>Advertising</h2>
-<p>The free version shows ads from Google AdMob. To serve and measure ads, the Google Mobile Ads SDK may collect and process your device's advertising ID, IP address, approximate location derived from IP, and app interaction and diagnostic data. This is handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. Your documents, their text and your folders are never shared with the ads SDK. Where required by law (for example in the EEA and UK), the app asks for your consent before personalised ads are shown. You can reset or delete your advertising ID in Android Settings → Google → Ads.</p>
+<p>The free version shows ads from Google AdMob. To serve and measure ads, the Google Mobile Ads SDK may collect and process your device's advertising ID, IP address, approximate location derived from IP, and app interaction and diagnostic data. This is handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. Your documents, their text, your folders and your Google Drive backup are never shared with the ads SDK. Where required by law (for example in the EEA and UK), the app asks for your consent before personalised ads are shown. You can reset or delete your advertising ID in Android Settings → Google → Ads.</p>
 
 <h2>Permissions</h2>
 <ul>
   <li><b>Camera</b> (only for Photo mode, passport photos and form photos) — asked when you tap the button.</li>
   <li><b>Notifications</b> — for the expiry reminders you set.</li>
   <li><b>Biometric</b> — to open locked folders with your phone's screen lock.</li>
-  <li><b>Internet</b> — only used by the ads SDK.</li>
+  <li><b>Internet and network state</b> — used by the ads SDK, and by Google Drive backup if you turn it on (network state lets backups wait for Wi-Fi).</li>
+  <li><b>Google account</b> (Google Drive backup only) — you choose the account in Google's own list; Docloft never sees your Google password.</li>
 </ul>
 <p>The app does not request access to your contacts, SMS, call log, location, microphone or all files on your phone.</p>
+
+<h2>Deleting your data</h2>
+<ul>
+  <li><b>On your phone:</b> delete documents (then Empty Trash), or uninstall the app to remove everything in its storage.</li>
+  <li><b>In Google Drive:</b> Settings → Google Drive backup → Turn off → "Delete it from Drive", or delete Docloft's hidden app data in Google Drive (see above).</li>
+  <li><b>Copies you made:</b> backup files and documents you saved to your phone or shared with other apps are yours to delete there.</li>
+  <li><b>Emails you sent us:</b> ask us at the address below and we will delete them.</li>
+</ul>
 
 <h2>Children</h2>
 <p>The app is not directed at children under 13.</p>
@@ -79,7 +108,7 @@
 <p>If this policy changes, the updated version will be posted on this page with a new date.</p>
 
 <h2>Contact</h2>
-<p>Questions: <a href="mailto:shaktiswaroop.business@gmail.com">shaktiswaroop.business@gmail.com</a></p>
+<p>Questions or requests: <a href="mailto:shaktiswaroop.business@gmail.com">shaktiswaroop.business@gmail.com</a></p>
 </main>
 <footer class="site">Developer: Shakti Swaroop Sahu. <a href="/">See all apps</a></footer>
 </body>
